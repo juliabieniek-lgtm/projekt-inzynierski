@@ -1,0 +1,3 @@
+"model","liczba_cech","AIC","lambda","lambda_poprzednia","lambda_na_brzegu","pominiete","auc_test"
+"AIC",4,83.3191460324232,NA,NA,NA,44,0.978682170542636
+"Ridge",30,NA,0.00337505431627994,0.039045582458943,FALSE,NA,0.991925064599483

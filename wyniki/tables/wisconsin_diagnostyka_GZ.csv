@@ -1,0 +1,3 @@
+"model","success","blad","PPV_cel","NPV_cel","prewalencja","LRplus_cel","LRminus_cel","LRplus_uzyskany","LRminus_uzyskany","PPV_uzyskane","NPV_uzyskane","prog_dolny_kandydat","prog_gorny_kandydat"
+"AIC",FALSE,"Brak niepustej strefy dla docelowych LR",0.7,0.9,0.371681415929204,3.94444444444444,0.187830687830688,3.94444444444444,0.19047619047619,0.7,0.89873417721519,0.44038313724784,-4.53142549063474
+"Ridge",FALSE,"Brak niepustej strefy dla docelowych LR",0.7,0.9,0.371681415929204,3.94444444444444,0.187830687830688,3.94444444444444,0.19047619047619,0.7,0.89873417721519,2.25007862521933,-3.41391547649292
